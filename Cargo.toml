@@ -43,7 +43,7 @@ serde_json = "1"
 base64 = "0.22"
 hex = "0.4"
 url = "2"
-colored = "2"
+colored = { package = "tinto", version = "0.1" }
 indicatif = "0.17"
 toml = "0.8"
 

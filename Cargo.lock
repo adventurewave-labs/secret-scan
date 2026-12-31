@@ -187,16 +187,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570"
 
 [[package]]
-name = "colored"
-version = "2.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "117725a109d387c937a1533ce01b450cbde6b88abceea8473c4d7a85853cda3c"
-dependencies = [
- "lazy_static",
- "windows-sys 0.59.0",
-]
-
-[[package]]
 name = "console"
 version = "0.15.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -830,7 +820,6 @@ version = "0.2.6"
 dependencies = [
  "base64",
  "clap",
- "colored",
  "criterion",
  "hex",
  "ignore",
@@ -841,6 +830,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tempfile",
+ "tinto",
  "toml",
  "url",
  "walkdir",
@@ -965,6 +955,15 @@ dependencies = [
  "getrandom",
  "once_cell",
  "rustix",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
+name = "tinto"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d437f93ed6f39fa1459c523289560a9db62ead1b1e13f445784d22c89b7a3136"
+dependencies = [
  "windows-sys 0.61.2",
 ]
 
